@@ -30,8 +30,8 @@ public class AppTest {
 
         driver = new ChromeDriver(options);
         driver.manage().window().maximize();
+        driver.get(new File("src/main/resources/login.html").toURI().toString());
 
-        driver.get(new File("src/main/resources/login.html").getAbsolutePath());
     }
 
     @Test
